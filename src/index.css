@@ -1,0 +1,26 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    font-family: 'Noto Serif KR', 'Cormorant Garamond', serif, system-ui;
+    background-color: #020617;
+    color: #f8fafc;
+  }
+
+  h1, h2, h3, h4, .font-editorial {
+    font-family: 'Noto Serif KR', 'Cormorant Garamond', Georgia, serif;
+  }
+}
+
+.font-serif-en {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fadeIn {
+  animation: fadeIn 0.4s ease-out forwards;
+}
